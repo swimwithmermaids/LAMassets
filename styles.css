@@ -169,6 +169,13 @@ button {
 	font-family: Georgia, serif;
 }
 
+.brand-logo {
+	width: 64px;
+	height: 64px;
+	object-fit: contain;
+	border-radius: 8px;
+}
+
 .header-inner nav {
 	display: flex;
 	align-items: center;
