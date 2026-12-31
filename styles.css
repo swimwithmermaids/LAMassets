@@ -762,6 +762,13 @@ footer {
 	font-size: 1.3rem;
 }
 
+.footer-brand .brand-logo {
+	width: 40px;
+	height: 40px;
+	object-fit: contain;
+	border-radius: 6px;
+}
+
 .footer-inner>a:hover {
 	text-decoration: underline;
 }
