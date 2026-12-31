@@ -726,6 +726,32 @@ address {
 	text-decoration: underline;
 }
 
+/* ========================================
+   Social Media
+   ======================================== */
+
+.social-section {
+	background: var(--sage);
+}
+
+.social-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 24px;
+}
+
+.facebook-button {
+	background: #0866FF;
+	border-color: #0866FF;
+	color: #FFFFFF;
+}
+
+.facebook-button:hover {
+	background: #0754D1;
+	border-color: #0754D1;
+}
 
 /* ========================================
    Footer
